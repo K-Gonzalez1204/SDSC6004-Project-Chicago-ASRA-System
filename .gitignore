@@ -1,0 +1,16 @@
+# Generated output
+data/
+output/
+report/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+Team_Main_Report_To_be_continued.pdf
+docs/
