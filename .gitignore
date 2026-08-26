@@ -1,0 +1,31 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Downloaded data and generated artifacts
+data/
+output/
+models/
+logs/
+*.log
+report/
+
+# IDE and local tooling
+.idea/
+.vscode/
+.project
+.pydevproject
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
